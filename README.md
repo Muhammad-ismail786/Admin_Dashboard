@@ -1,3 +1,44 @@
+# Admin_Dashboard
+
+This repository contains the Admin Dashboard web application (Next.js + TypeScript) for the Voultrex project.
+
+Repository: https://github.com/Muhammad-ismail786/Admin_Dashboard.git
+
+Quick setup — if you’ve done this kind of thing before
+
+```bash
+echo "# Admin_Dashboard" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Muhammad-ismail786/Admin_Dashboard.git
+git push -u origin main
+```
+
+Or to push an existing project to the remote
+
+```bash
+git remote add origin https://github.com/Muhammad-ismail786/Admin_Dashboard.git
+git branch -M main
+git push -u origin main
+```
+
+Project quick run (local)
+
+```bash
+# from project root
+npm install
+npm run dev
+# open http://localhost:3000
+```
+
+Notes
+- The local folder name is `Admin_Dahboard` (typo) — that does not affect the remote repo name.
+- Pushing to GitHub requires authentication (personal access token or SSH key). If push fails, follow GitHub authentication instructions or use the GitHub CLI (`gh auth login`).
+
+Contact
+Owner: Muhammad Ismail (GitHub: Muhammad-ismail786)
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
